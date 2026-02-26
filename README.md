@@ -21,7 +21,7 @@ You can see a full example on the [examples folder](./examples).
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     typst-wrapper = {
-      url = "path:..";
+      url = "github:miniluz/typst-wrapper";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
