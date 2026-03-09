@@ -92,6 +92,7 @@
         in
         {
           default = pkgs.mkShellNoCC {
+            allowSubstitutes = false;
             packages = [ wrappedTypst ];
 
             shellHook = ''
